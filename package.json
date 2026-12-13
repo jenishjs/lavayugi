@@ -1,0 +1,9 @@
+{
+  "name": "lavayugi",
+  "version": "0.5.0",
+  "description": "PS5-inspired launcher prototype for Samsung TVs",
+  "packageType": "app",
+  "appName": "Lavayugi",
+  "appPath": "app/index.html",
+  "keys": []
+}
