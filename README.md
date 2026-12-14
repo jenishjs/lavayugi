@@ -1,1 +1,2 @@
-Lavayugi v1.1.0 — experimental Netflix HTTP integration. Default loopback; configurable IPv4 address. Browser CORS/mixed content may prevent requests. TizenTube retained. Other native apps and Return unresolved.
+Lavayugi 1.2.0 — Minimal Edition
+Two tiles: TizenTube and Stremio. Up opens focus on Settings; OK opens it; Down returns to tiles. TizenTube launch logic retained. Stremio requires verified Samsung API app ID in Advanced app mapping; GET test before POST launch. HTTP 401 may still prevent launch. Auto-start and return from external apps remain unresolved; leave auto-start disabled during testing. No apps are uninstalled. Network icon indicates browser online status, not signal strength.
