@@ -1,9 +1,10 @@
 {
   "name": "lavayugi",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "description": "Minimal two-app entertainment launcher for Samsung TVs",
   "packageType": "app",
   "appName": "Lavayugi",
   "appPath": "app/index.html",
-  "keys": []
+  "keys": [],
+  "serviceFile": "service/service.js"
 }

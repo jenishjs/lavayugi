@@ -1,2 +1,2 @@
-# Lavayugi v1.3 diagnostic
-Native Stremio launch test using verified ID IkWsFHtOY9.Stremio. Persistent diagnostic in Settings. No automatic HTTP fallback. UI and TizenTube launch unchanged. Return and autostart not implemented. Samsung API settings retained for manual testing.
+# Lavayugi 1.4.0
+Experimental local service build. TizenBrew serviceFile starts a Node HTTP helper on loopback port 8094. Only the fixed Stremio ID is supported; Samsung requests go to loopback port 8001. No phone or LAN IP configuration required if the helper works. Test Settings > Local helper diagnostics > Test local helper, then launch Stremio. Return and autostart are unchanged. Upload all files including service/service.js; purge CDN paths. Based on documented TizenBrew serviceFile support and App Catalogue's documented local helper architecture; independently implemented. TV compatibility unverified.
