@@ -1,2 +1,2 @@
-Lavayugi 1.2.0 — Minimal Edition
-Two tiles: TizenTube and Stremio. Up opens focus on Settings; OK opens it; Down returns to tiles. TizenTube launch logic retained. Stremio requires verified Samsung API app ID in Advanced app mapping; GET test before POST launch. HTTP 401 may still prevent launch. Auto-start and return from external apps remain unresolved; leave auto-start disabled during testing. No apps are uninstalled. Network icon indicates browser online status, not signal strength.
+# Lavayugi v1.3 diagnostic
+Native Stremio launch test using verified ID IkWsFHtOY9.Stremio. Persistent diagnostic in Settings. No automatic HTTP fallback. UI and TizenTube launch unchanged. Return and autostart not implemented. Samsung API settings retained for manual testing.
